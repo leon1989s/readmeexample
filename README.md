@@ -1,2 +1,1 @@
-# readmeexample
-εργασία εκπα clustering
+# Example of README.md
